@@ -17,7 +17,7 @@ English first, Bahasa Indonesia below.
 **Stike Nyong** ("the app") is a remote control for toy cars built with Arduino or ESP boards. This page explains what the app does with information.
 
 ### Who is responsible
-The app is published by **[OWNER NAME]**. Contact: **[CONTACT EMAIL]**.
+The app is published by **Robotik Indonesia**. Contact: **projectsrobotikid@gmail.com**.
 
 ### What stays on your phone
 The app has no accounts and no sign-in. These things are saved **only on your phone** and are never sent to us:
@@ -50,7 +50,7 @@ The app is meant to be downloaded and set up by a parent or guardian. A child ma
 If this policy changes, the new version will be published on this page with a new date.
 
 ### Contact
-**[CONTACT EMAIL]**
+**projectsrobotikid@gmail.com**
 
 ---
 
@@ -59,7 +59,7 @@ If this policy changes, the new version will be published on this page with a ne
 **Stike Nyong** ("aplikasi") adalah remote control untuk mainan mobil berbasis Arduino atau ESP. Halaman ini menjelaskan apa yang dilakukan aplikasi terhadap informasi.
 
 ### Penanggung jawab
-Aplikasi diterbitkan oleh **[NAMA PEMILIK]**. Kontak: **[EMAIL KONTAK]**.
+Aplikasi diterbitkan oleh **Robotik Indonesia**. Kontak: **projectsrobotikid@gmail.com**.
 
 ### Yang tersimpan hanya di ponsel Anda
 Aplikasi tidak memakai akun dan tidak ada proses masuk. Hal berikut disimpan **hanya di ponsel Anda** dan tidak pernah dikirim kepada kami:
@@ -92,4 +92,4 @@ Aplikasi dimaksudkan untuk diunduh dan diatur oleh orang tua atau wali. Anak dap
 Bila kebijakan ini berubah, versi baru akan diterbitkan di halaman ini dengan tanggal baru.
 
 ### Kontak
-**[EMAIL KONTAK]**
+**projectsrobotikid@gmail.com**
